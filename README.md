@@ -1,25 +1,20 @@
 # Camelizer Dart
 
+العربية: [README.ar.md](README.ar.md)
+
 A small Dart script that fixes badly named code in Flutter & Dart projects.
-
 Some projects use `SCREAMING_SNAKE_CASE` for constants, variables and enum values (`MAX_RETRY_COUNT`, `GUEST_USER`).
-
 The script renames them to the `lowerCamelCase` style that Dart recommends (`maxRetryCount`, `guestUser`) and updates every place they are used.
 
 What it renames, inside the `lib` folder:
-
 - `const` and `final` names written in capitals (including `static` ones inside classes)
 - enum values
 
 It lists every change first and only edits the files after you answer `y`.
 
-العربية: [README.ar.md](README.ar.md)
-
 > [!WARNING]
 > **Disclaimer:** Camelizer Dart is provided **"as is", without any warranty** of any kind.
-> 
 >  The authors and contributors are **not liable** for any damage, loss of data, or any other harm or loss arising from using or being unable to use this software.
-> 
 > You use it at your own risk.
 
 ## Usage
@@ -31,21 +26,17 @@ dart run snake_to_camel.dart
 ```
 
 The files are changed in place, so commit or back up the project first.
-
 Text inside strings and comments is left as it is; only code changes, including interpolations such as `$NAME` and `${NAME}` inside strings.
 
 ### Try it
 
 This repository ships a sample file, [lib/main.dart](lib/main.dart), full of badly named constants and enum values.
-
 Run the command above in this folder to see the script at work.
 
 ## License
 
 Copyright (c) 2026 Makintoshz.
-
 Licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
-
 The software is provided as is, without warranty; see the disclaimer above.
 
 ## Support me
