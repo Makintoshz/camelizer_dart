@@ -1,6 +1,8 @@
 # محوّل الأسماء (Camelizer Dart)
 
-English: [README.md](README.md)
+English: [README.md](README.md).
+
+فيه نسخة بايثون من السكربت: [camelizer_python](https://github.com/Makintoshz/camelizer_python).
 
 سكربت Dart صغير يصلّح الأسماء المكتوبة بطريقة غلط في مشاريع Flutter & Dart.
 
@@ -34,10 +36,6 @@ dart run snake_to_camel.dart
 
 في المستودع ملف تجربة [lib/main.dart](lib/main.dart) فيه ثوابت وقيم enum بأسماء غلط.\
 شغّل الأمر فوق في هذا المجلد وشوف السكربت وهو يشتغل.
-
-## نسخة بايثون
-
-فيه نسخة بايثون من السكربت: [camelizer_python](https://github.com/Makintoshz/camelizer_python).
 
 ## الرخصة
 

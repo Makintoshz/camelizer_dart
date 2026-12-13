@@ -1,6 +1,8 @@
 # Camelizer Dart
 
-العربية: [README.ar.md](README.ar.md)
+العربية: [README.ar.md](README.ar.md).
+
+Also available in Python: [camelizer_python](https://github.com/Makintoshz/camelizer_python).
 
 A small Dart script that fixes badly named code in Flutter & Dart projects.
 
@@ -33,10 +35,6 @@ Text inside strings and comments is left as it is; only code changes, including 
 
 This repository ships a sample file, [lib/main.dart](lib/main.dart), full of badly named constants and enum values.\
 Run the command above in this folder to see the script at work.
-
-## Python version
-
-A Python version of this script is also available: [camelizer_python](https://github.com/Makintoshz/camelizer_python).
 
 ## License
 
