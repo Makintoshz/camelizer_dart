@@ -1,5 +1,7 @@
 # محوّل الأسماء (Camelizer Dart)
 
+English: [README.md](README.md)
+
 سكربت Dart صغير يصلّح الأسماء المكتوبة بطريقة غلط في مشاريع Flutter & Dart.
 
 بعض المشاريع تكتب الثوابت والمتغيرات وقيم الـ enum بأسلوب `SCREAMING_SNAKE_CASE` (مثل `MAX_RETRY_COUNT` و `GUEST_USER`).\
@@ -11,8 +13,6 @@
 - قيم الـ enum
 
 يعرض لك كل التغييرات أول، وما يعدّل الملفات إلا إذا جاوبت `y`.
-
-English: [README.md](README.md)
 
 > [!WARNING]
 > **إخلاء مسؤولية:** محوّل الأسماء مقدّم **"كما هو" وبدون أي ضمان**.\
