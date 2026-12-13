@@ -34,6 +34,10 @@ Text inside strings and comments is left as it is; only code changes, including 
 This repository ships a sample file, [lib/main.dart](lib/main.dart), full of badly named constants and enum values.\
 Run the command above in this folder to see the script at work.
 
+## Python version
+
+A Python version of this script is also available: [camelizer_python](https://github.com/Makintoshz/camelizer_python).
+
 ## License
 
 Copyright (c) 2026 Makintoshz.\
